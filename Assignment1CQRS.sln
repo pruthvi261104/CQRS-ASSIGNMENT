@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36616.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assignment1CQRS", "Assignment1CQRS.csproj", "{0440342E-1042-4AE3-8BAE-4FD05BAD0567}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0440342E-1042-4AE3-8BAE-4FD05BAD0567}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0440342E-1042-4AE3-8BAE-4FD05BAD0567}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0440342E-1042-4AE3-8BAE-4FD05BAD0567}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0440342E-1042-4AE3-8BAE-4FD05BAD0567}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6581A19C-593B-422F-8B41-A6890F8F1E6A}
+	EndGlobalSection
+EndGlobal

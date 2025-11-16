@@ -1,0 +1,6 @@
+@Assignment1CQRS_HostAddress = http://localhost:5074
+
+GET {{Assignment1CQRS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
